@@ -43,7 +43,7 @@ export default function Hero() {
           <div className="mb-7 inline-flex max-w-full items-center gap-2 rounded-full border border-green-500/20 bg-green-500/10 px-4 py-2 text-xs text-green-400 sm:text-sm">
             <span className="h-2 w-2 shrink-0 animate-pulse rounded-full bg-green-400" />
 
-            Disponible para proyectos freelance
+            Disponible para oportunidades junior
           </div>
 
           {/* Nombre */}
@@ -55,18 +55,14 @@ export default function Hero() {
           <h1 className="text-[clamp(2rem,8.5vw,3.75rem)] font-extrabold leading-tight tracking-tight">
             Desarrollador
             <br />
-
             <span className="bg-gradient-to-r from-violet-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent">
-              Full Stack.
+              Full Stack & AI.
             </span>
           </h1>
 
           {/* Descripción */}
           <p className="mt-7 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
-            Desarrollo aplicaciones web y soluciones de software
-            con React, Java, Spring Boot y PostgreSQL.
-            Transformo ideas en aplicaciones funcionales,
-            modernas y organizadas.
+            Construyo aplicaciones web y APIs con React, Java, Spring Boot y PostgreSQL. También integro IA generativa mediante Gemini, embeddings y RAG para crear experiencias útiles y basadas en contexto.
           </p>
 
           {/* BOTONES PRINCIPALES */}
@@ -198,7 +194,7 @@ export default function Hero() {
                 </div>
 
                 <p className="text-sm leading-relaxed text-slate-400">
-                  React · JavaScript · Tailwind CSS
+                  React · JavaScript · TypeScript · Tailwind CSS
                 </p>
               </div>
 
@@ -213,7 +209,7 @@ export default function Hero() {
                 </div>
 
                 <p className="text-sm leading-relaxed text-slate-400">
-                  Java · Spring Boot · REST API
+                  Java · Spring Boot · REST APIs · Python
                 </p>
               </div>
 
@@ -228,7 +224,7 @@ export default function Hero() {
                 </div>
 
                 <p className="text-sm leading-relaxed text-slate-400">
-                  PostgreSQL · MySQL · SQLite
+                  PostgreSQL · pgvector · SQLite · MySQL
                 </p>
 
                 <p className="mt-2 text-xs text-slate-500">
