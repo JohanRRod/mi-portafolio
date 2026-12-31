@@ -23,13 +23,16 @@ const projects = [
     title: "FitPass",
     subtitle: "Plataforma de gestión de gimnasios",
     description:
-      "Sistema de gestión de gimnasios con administración de clientes, planes, sucursales y membresías. Participé en el desarrollo del backend mediante APIs REST, validaciones y persistencia de datos.",
+      "Plataforma full stack para administrar clientes, planes, sucursales y membresías. Desarrollé funcionalidades backend y APIs REST, e integré un asistente con Gemini API y RAG: embeddings, recuperación semántica con PostgreSQL/pgvector y contexto actualizado del catálogo público.",
     technologies: [
       "Java",
       "Spring Boot",
       "PostgreSQL",
       "React",
       "REST API",
+      "Gemini API",
+      "RAG",
+      "pgvector",
     ],
     image: "/projects/fitpass.png",
     github: "https://github.com/JohanRRod/Proyecto-PrograC",
@@ -70,9 +73,9 @@ const projects = [
 
 
 const skills = [
-  { name: "Frontend", icon: Code2, items: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"] },
-  { name: "Backend", icon: Server, items: ["Java", "Spring Boot", "REST API", "Python"] },
-  { name: "Bases de datos", icon: Database, items: ["PostgreSQL", "MySQL", "SQLite", "SQL"] },
+  { name: "Frontend", icon: Code2, items: ["React", "JavaScript", "TypeScript", "HTML", "CSS", "Tailwind CSS"] },
+  { name: "Backend", icon: Server, items: ["Java", "Spring Boot", "REST APIs", "Python", "Gemini API", "RAG"] },
+  { name: "Bases de datos", icon: Database, items: ["PostgreSQL", "pgvector", "MySQL", "SQLite", "SQL"] },
 ];
 
 const navigation = [
@@ -146,18 +149,19 @@ export default function App() {
             <div className="max-w-3xl space-y-5 text-lg leading-relaxed text-slate-400">
               <p>
                 Soy estudiante de Ingeniería en Sistemas de la Universidad
-                Mesoamericana, con cierre de cursos y formación en desarrollo
-                de software, bases de datos y tecnologías web.
+                Mesoamericana, con cierre de cursos y actualmente trabajando
+                en el proyecto final de graduación. Me enfoco en desarrollo
+                Full Stack e integración de inteligencia artificial.
               </p>
               <p>
-                He participado en proyectos académicos de desarrollo
-                backend, aplicaciones web, sistemas de gestión y
-                aplicaciones móviles.
+                He desarrollado proyectos con React, Java, Spring Boot, APIs REST
+                y PostgreSQL. En FitPass integré Google Gemini API con un
+                flujo RAG, embeddings y búsqueda semántica mediante pgvector.
               </p>
               <p>
-                Actualmente busco oportunidades profesionales y proyectos
-                freelance donde pueda aportar mis conocimientos,
-                continuar aprendiendo y desarrollar soluciones reales.
+                Busco mi primera oportunidad profesional en desarrollo de software,
+                donde pueda contribuir con proyectos reales, colaborar con
+                equipos y seguir creciendo en aplicaciones impulsadas por IA.
               </p>
             </div>
           </div>
